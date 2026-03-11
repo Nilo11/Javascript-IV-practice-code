@@ -1,0 +1,29 @@
+ <!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Circle Area Calculator</h2>
+    <input type="number" id="radiusInput" placeholder="Enter radius">
+    <button onclick="displayArea()">Calculate Area</button>
+    <p id="areaResult"></p>
+
+    <script>
+        function calculateArea(radius) {
+            // Formula: π * r²
+            return Math.PI * Math.pow(radius, 2);
+        }
+
+        function displayArea() {
+            let r = document.getElementById("radiusInput").value;
+            if (r === "" || r < 0) {
+                document.getElementById("areaResult").innerText = "Please enter a valid positive radius.";
+            } else {
+                let area = calculateArea(Number(r));
+                // .toFixed(2) rounds the result to 2 decimal places
+                document.getElementById("areaResult").innerText = "Area: " + area.toFixed(2);
+            }
+        }
+    </script>
+
+</body>
+</html>

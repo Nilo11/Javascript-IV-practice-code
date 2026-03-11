@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <script>
+        function swap(a, b) {
+            console.log("Before: a =", a, "b =", b);
+            
+            // Simple logic using a temporary variable
+            let temp = a;
+            a = b;
+            b = temp;
+
+            console.log("After: a =", a, "b =", b);
+            document.write("After Swapping: a = " + a + ", b = " + b);
+        }
+
+        // Example usage:
+        swap(10, 20);
+    </script>
+
+</body>
+</html>

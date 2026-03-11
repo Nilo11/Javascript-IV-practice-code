@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <script>
+        // Function with a default value for y
+        function multiply(x, y = 5) {
+            return x * y;
+        }
+
+        // Case 1: Using both arguments
+        let res1 = multiply(10, 2); 
+        document.write("10 * 2 = " + res1 + "<br>"); // 20
+
+        // Case 2: Using only one argument (y defaults to 5)
+        let res2 = multiply(10); 
+        document.write("10 * 5 (default) = " + res2); // 50
+        
+        console.log("Result 1:", res1);
+        console.log("Result 2:", res2);
+    </script>
+
+</body>
+</html>

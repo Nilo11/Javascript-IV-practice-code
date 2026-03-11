@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Multiplication Table</h2>
+    <input type="number" id="tableInput" placeholder="Enter a number">
+    <button onclick="displayTable()">Generate Table</button>
+    <div id="tableOutput"></div>
+
+    <script>
+        function printMultiplicationTable(n) {
+            let tableContent = "<h3>Table of " + n + "</h3>";
+            for (let i = 1; i <= 10; i++) {
+                tableContent += n + " x " + i + " = " + (n * i) + "<br>";
+            }
+            return tableContent;
+        }
+
+        function displayTable() {
+            let num = document.getElementById("tableInput").value;
+            if (num === "") {
+                document.getElementById("tableOutput").innerHTML = "Please enter a number.";
+            } else {
+                let result = printMultiplicationTable(Number(num));
+                document.getElementById("tableOutput").innerHTML = result;
+            }
+        }
+    </script>
+
+</body>
+</html>

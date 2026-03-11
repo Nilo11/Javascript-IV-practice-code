@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Even or Odd Checker</h2>
+    <input type="number" id="numInput" placeholder="Enter a number">
+    <button onclick="checkNumber()">Check</button>
+    <p id="result"></p>
+
+    <script>
+        function isEven(n) {
+            return n % 2 === 0;
+        }
+
+        function checkNumber() {
+            // Get the value from the input field
+            let val = document.getElementById("numInput").value;
+            
+            // Convert to a number and check
+            if (val === "") {
+                document.getElementById("result").innerText = "Please enter a number.";
+            } else {
+                let result = isEven(Number(val));
+                document.getElementById("result").innerText = "Is even: " + result;
+            }
+        }
+    </script>
+
+</body>
+</html>

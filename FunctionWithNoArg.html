@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hello World Greeting</title>
+</head>
+<body>
+
+    <!-- An HTML element to display the output -->
+    <p id="output"></p>
+
+     
+    <script>
+        // 1. Define the greet() function that takes no arguments
+        function greet() {
+            var message = "Hello, World!";
+            // Print the message to the console
+            console.log(message);
+            // Also display the message in the HTML document
+            document.getElementById("output").innerHTML = message;
+        }
+
+        // 2. Call the greet() function to execute it
+        greet();
+    </script>
+
+</body>
+</html>
